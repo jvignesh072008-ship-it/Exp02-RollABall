@@ -56,9 +56,11 @@ public class Roll : MonoBehaviour
         GetComponent<Rigidbody>().AddForce(x, y, z);
     }
 }
-```
 
+```
 ## Output:
-![alt text](<Screenshot (151).png>)
+<img width="1920" height="1080" alt="Screenshot (151)" src="https://github.com/user-attachments/assets/2ad9c597-03ef-4e7d-83d5-55ec725be021" />
+
 ## Result:
+
 Thus 3D application to roll a ball in unity is developed.
